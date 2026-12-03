@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-06-20 09:18-0400\n"
-"PO-Revision-Date: 2026-11-22 19:30+0000\n"
+"PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/"
 "libdnf-master/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: libdnf/conf/ConfigMain.cpp:62 libdnf/conf/OptionSeconds.cpp:40
 msgid "no value specified"
@@ -197,12 +197,12 @@ msgstr "neizdevās atvērt: %s"
 #: libdnf/dnf-sack.cpp:537
 #, c-format
 msgid "cannot create temporary file: %s"
-msgstr "nevar izveidot pagaidu failu: %s"
+msgstr "nevar izveidot pagaidu datni: %s"
 
 #: libdnf/dnf-sack.cpp:547
 #, c-format
 msgid "failed opening tmp file: %s"
-msgstr "neizdevās atvērt pagaidu failu: %s"
+msgstr "neizdevās atvērt pagaidu datni: %s"
 
 #: libdnf/dnf-sack.cpp:559
 #, c-format
@@ -211,12 +211,12 @@ msgstr "write_main() neizdevās ierakstīt datus: %i"
 
 #: libdnf/dnf-sack.cpp:576
 msgid "write_main() failed to re-load written solv file"
-msgstr "write_main() neizdevās atkārtoti ielādēt ierakstīto solv failu"
+msgstr "write_main() neizdevās atkārtoti ielādēt ierakstīto solv datni"
 
 #: libdnf/dnf-sack.cpp:641
 #, c-format
 msgid "can not create temporary file %s"
-msgstr "nevar izveidot pagaidu failu %s"
+msgstr "nevar izveidot pagaidu datni %s"
 
 #: libdnf/dnf-sack.cpp:659
 #, c-format
@@ -225,12 +225,12 @@ msgstr "write_ext(%1$d) neizdevās: %2$d"
 
 #: libdnf/dnf-sack.cpp:714
 msgid "null repo md file"
-msgstr "tukšs repozitorija md fails"
+msgstr "tukša repozitorija md datne"
 
 #: libdnf/dnf-sack.cpp:723
 #, c-format
 msgid "can not read file %1$s: %2$s"
-msgstr "nevar nolasīt failu %1$s: %2$s"
+msgstr "nevar nolasīt datni %1$s: %2$s"
 
 #: libdnf/dnf-sack.cpp:737
 msgid "repo_add_solv() has failed."
@@ -251,7 +251,7 @@ msgstr "neizdevās automātiski noteikt arhitektūru"
 #: libdnf/dnf-sack.cpp:955
 #, c-format
 msgid "failed creating cachedir %s"
-msgstr "neizdevās izveidot kešatmiņas direktoriju %s"
+msgstr "neizdevās izveidot kešatmiņas mapi %s"
 
 #: libdnf/dnf-sack.cpp:1727
 msgid "failed calculating RPMDB checksum"
@@ -308,7 +308,7 @@ msgstr "Neizdevās pārbaudīt neuzticamos: "
 #: libdnf/dnf-transaction.cpp:377
 #, c-format
 msgid "Downloaded file for %s not found"
-msgstr "Lejupielādētais %s fails nav atrasts"
+msgstr "Lejupielādētā %s datne nav atrasta"
 
 #: libdnf/dnf-transaction.cpp:397
 #, c-format
@@ -323,12 +323,12 @@ msgstr "Neizdevās iegūt CacheDir vērtību"
 #: libdnf/dnf-transaction.cpp:911
 #, c-format
 msgid "Failed to get filesystem free size for %s: "
-msgstr "Neizdevās iegūt %s failu sistēmas brīvo vietu: "
+msgstr "Neizdevās iegūt %s datņu sistēmas brīvo vietu: "
 
 #: libdnf/dnf-transaction.cpp:919
 #, c-format
 msgid "Failed to get filesystem free size for %s"
-msgstr "Neizdevās iegūt %s failu sistēmas brīvo vietu"
+msgstr "Neizdevās iegūt %s datņu sistēmas brīvo vietu"
 
 #: libdnf/dnf-transaction.cpp:935
 #, c-format
@@ -357,7 +357,7 @@ msgstr "Transakcija nenonāca līdz rakstīšanas fāzei, bet neatgrieza kļūdu
 #: libdnf/dnf-utils.cpp:111 libdnf/hy-iutil.cpp:399
 #, c-format
 msgid "cannot open directory %1$s: %2$s"
-msgstr "nevar atvērt direktoriju %1$s: %2$s"
+msgstr "nevar atvērt mapi %1$s: %2$s"
 
 #: libdnf/dnf-utils.cpp:136
 #, c-format
@@ -600,7 +600,7 @@ msgstr "Neizdevās iestatīt %1$s atļaujas: %2$s"
 #: libdnf/hy-iutil.cpp:376
 #, c-format
 msgid "cannot create directory %1$s: %2$s"
-msgstr "nevar izveidot direktoriju %1$s: %2$s"
+msgstr "nevar izveidot mapi %1$s: %2$s"
 
 #: libdnf/hy-iutil.cpp:411
 #, c-format
@@ -657,7 +657,7 @@ msgstr "Nevar ielādēt moduļa „%s:%s” drošā režīma (Fail-Safe) datus"
 #: libdnf/module/ModulePackageContainer.cpp:1638
 #, c-format
 msgid "Unable to create directory \"%s\" for modular Fail Safe data: %s"
-msgstr "Nevar izveidot direktoriju „%s” moduļu drošā režīma datiem: %s"
+msgstr "Nevar izveidot mapi „%s” moduļu drošā režīma datiem: %s"
 
 #: libdnf/module/ModulePackageContainer.cpp:1660
 #, c-format
@@ -718,7 +718,7 @@ msgstr "Plugins::loadPlugins() dirPath nevar būt tukšs"
 #: libdnf/plugin/plugin.cpp:105
 #, c-format
 msgid "Can't read plugin directory \"%s\": %s"
-msgstr "Nevar nolasīt spraudņu direktoriju „%s”: %s"
+msgstr "Nevar nolasīt spraudņu mapi „%s”: %s"
 
 #: libdnf/plugin/plugin.cpp:114
 #, c-format
@@ -822,22 +822,22 @@ msgstr "atdzīvināšana: „%s” neizdevās, neatbilst repomd."
 #: libdnf/repo/Repo.cpp:1257
 #, c-format
 msgid "Cannot create repo destination directory \"%s\": %s"
-msgstr "Nevar izveidot repozitorija mērķa direktoriju „%s”: %s"
+msgstr "Nevar izveidot repozitorija mērķa mapi „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1263
 #, c-format
 msgid "Cannot create repo temporary directory \"%s\": %s"
-msgstr "Nevar izveidot repozitorija pagaidu direktoriju „%s”: %s"
+msgstr "Nevar izveidot repozitorija pagaidu mapi „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1277
 #, c-format
 msgid "Cannot create directory \"%s\": %s"
-msgstr "Nevar izveidot direktoriju „%s”: %s"
+msgstr "Nevar izveidot mapi „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1300
 #, c-format
 msgid "Cannot rename directory \"%s\" to \"%s\": %s"
-msgstr "Nevar pārdēvēt direktoriju „%s” par „%s”: %s"
+msgstr "Nevar pārdēvēt mapi „%s” par „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1323
 #, c-format
@@ -911,7 +911,7 @@ msgstr "Mēģinājums atjaunināt transakcijas vienumu pabeigtā transakcijā"
 
 #: libdnf/transaction/Transformer.cpp:659
 msgid "Transformer: can't open history persist dir"
-msgstr "Transformer: nevar atvērt vēstures pastāvīgo direktoriju"
+msgstr "Transformer: nevar atvērt vēstures pastāvīgo mapi"
 
 #: libdnf/transaction/Transformer.cpp:672
 msgid "Couldn't find a history database"
