@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 10:14+0000\n"
+"POT-Creation-Date: 2026-12-09 12:53+0000\n"
 "PO-Revision-Date: 2026-12-09 01:53+0000\n"
 "Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/dnf/"
@@ -106,42 +106,42 @@ msgstr "no s'ha pogut convertir '%s' a segons"
 msgid "GetValue(): Value not set"
 msgstr "GetValue(): Valor no establert"
 
-#: libdnf/dnf-context.cpp:3351 libdnf/dnf-context.cpp:3360
+#: libdnf/dnf-context.cpp:3365 libdnf/dnf-context.cpp:3374
 #, c-format
 msgid "Cannot enable more streams from module '%s' at the same time"
 msgstr "No es poden habilitar més fluxos del mòdul «%s» al mateix temps"
 
-#: libdnf/dnf-context.cpp:3369 libdnf/dnf-context.cpp:3387
+#: libdnf/dnf-context.cpp:3383 libdnf/dnf-context.cpp:3401
 #, c-format
 msgid ""
 "Cannot enable module '%1$s' stream '%2$s': State of module already modified"
 msgstr ""
 "No es pot habilitar el mòdul «%1$s» flux «%2$s»: Estat del mòdul ja modificat"
 
-#: libdnf/dnf-context.cpp:3436
+#: libdnf/dnf-context.cpp:3450
 #, c-format
 msgid "Modular dependency problem with Defaults: %s"
 msgstr "Problema de dependència modular amb els Valors Predeterminats: %s"
 
-#: libdnf/dnf-context.cpp:3439
+#: libdnf/dnf-context.cpp:3453
 #, c-format
 msgid "Modular dependency problem with the latest modules: %s"
 msgstr "Problema de dependència modular amb els últims mòduls: %s"
 
-#: libdnf/dnf-context.cpp:3443
+#: libdnf/dnf-context.cpp:3457
 #, c-format
 msgid "Modular dependency problem: %s"
 msgstr "Problema de dependència modular: %s"
 
-#: libdnf/dnf-context.cpp:3466 libdnf/dnf-context.cpp:3490
-#: libdnf/dnf-context.cpp:3501 libdnf/dnf-context.cpp:3540
-#: libdnf/dnf-context.cpp:3556 libdnf/dnf-context.cpp:3588
-#: libdnf/dnf-context.cpp:3637 libdnf/dnf-context.cpp:3647
+#: libdnf/dnf-context.cpp:3480 libdnf/dnf-context.cpp:3504
+#: libdnf/dnf-context.cpp:3515 libdnf/dnf-context.cpp:3554
+#: libdnf/dnf-context.cpp:3570 libdnf/dnf-context.cpp:3602
+#: libdnf/dnf-context.cpp:3651 libdnf/dnf-context.cpp:3661
 #, c-format
 msgid "Unable to resolve argument '%s'"
 msgstr "No s'ha pogut resoldre l'argument «%s»"
 
-#: libdnf/dnf-context.cpp:3473
+#: libdnf/dnf-context.cpp:3487
 #, c-format
 msgid ""
 "Only module name is required. Ignoring unneeded information in argument: '%s'"
@@ -149,27 +149,27 @@ msgstr ""
 "Només es requereix el nom del mòdul. S'ignora la informació innecessària a "
 "l'argument: «%s»"
 
-#: libdnf/dnf-context.cpp:3487
+#: libdnf/dnf-context.cpp:3501
 #, c-format
 msgid "Cannot reset module '%s': State of module already modified"
 msgstr "No es pot restablir el mòdul «%s»: Estat del mòdul ja modificat"
 
-#: libdnf/dnf-context.cpp:3498
+#: libdnf/dnf-context.cpp:3512
 #, c-format
 msgid "Cannot disable module '%s': State of module already modified"
 msgstr "No es pot desactivar el mòdul «%s»: Estat del mòdul ja modificat"
 
-#: libdnf/dnf-context.cpp:3529 libdnf/dnf-context.cpp:3625
-#: libdnf/dnf-context.cpp:3806
+#: libdnf/dnf-context.cpp:3543 libdnf/dnf-context.cpp:3639
+#: libdnf/dnf-context.cpp:3820
 msgid "No modular data available"
 msgstr "No hi ha dades modulars disponibles"
 
-#: libdnf/dnf-context.cpp:3546
+#: libdnf/dnf-context.cpp:3560
 #, c-format
 msgid "Ignoring unneeded information in argument: '%s'"
 msgstr "S'ignora la informació innecessària a l'argument: «%s»"
 
-#: libdnf/dnf-context.cpp:3584
+#: libdnf/dnf-context.cpp:3598
 #, c-format
 msgid ""
 "Problem during enablement of dependency tree for module '%1$s' stream "
@@ -178,50 +178,50 @@ msgstr ""
 "Problema durant l'habilitació de l'arbre de dependències per al mòdul «%1$s» "
 "flux «%2$s»: %3$s"
 
-#: libdnf/dnf-context.cpp:3596
+#: libdnf/dnf-context.cpp:3610
 msgid "Problems appeared for module enable request:"
 msgstr "Han aparegut problemes per a la sol·licitud d'habilitació del mòdul:"
 
-#: libdnf/dnf-context.cpp:3691
+#: libdnf/dnf-context.cpp:3705
 #, c-format
 msgid "No active module packages found for module spec '%s'"
 msgstr ""
 "No s'han trobat paquets de mòdul actius per a l'especificació del mòdul «%s»"
 
-#: libdnf/dnf-context.cpp:3696
+#: libdnf/dnf-context.cpp:3710
 #, c-format
 msgid "Cannot install module '%s' from fail-safe repository"
 msgstr "No es pot instal·lar el mòdul «%s» des del dipòsit fail-safe"
 
-#: libdnf/dnf-context.cpp:3703
+#: libdnf/dnf-context.cpp:3717
 #, c-format
 msgid "No profile found matching '%s'"
 msgstr "No s'ha trobat cap perfil coincident amb «%s»"
 
-#: libdnf/dnf-context.cpp:3757
+#: libdnf/dnf-context.cpp:3771
 #, c-format
 msgid "No match for package '%s' for module spec %s"
 msgstr ""
 "No hi ha coincidència per al paquet «%s» per a l'especificació del mòdul %s"
 
-#: libdnf/dnf-context.cpp:3768
+#: libdnf/dnf-context.cpp:3782
 #, c-format
 msgid "Problem during install for module '%1$s' stream '%2$s': %3$s"
 msgstr "Problema durant la instal·lació per al mòdul «%1$s» flux «%2$s»: %3$s"
 
-#: libdnf/dnf-context.cpp:3777
+#: libdnf/dnf-context.cpp:3791
 msgid "Problems appeared for module install request:"
 msgstr "Han aparegut problemes per a la sol·licitud d'instal·lació del mòdul:"
 
-#: libdnf/dnf-context.cpp:3836
+#: libdnf/dnf-context.cpp:3850
 msgid "Problems appeared for module reset request:"
 msgstr "Han aparegut problemes per a la sol·licitud de restabliment del mòdul:"
 
-#: libdnf/dnf-context.cpp:3837 libdnf/dnf-context.cpp:3896
+#: libdnf/dnf-context.cpp:3851 libdnf/dnf-context.cpp:3910
 msgid "Problems appeared for module disable request:"
 msgstr "Han aparegut problemes per a la sol·licitud de desactivació del mòdul:"
 
-#: libdnf/dnf-context.cpp:3928
+#: libdnf/dnf-context.cpp:3942
 #, c-format
 msgid ""
 "The operation would result in switching of module '%s' stream '%s' to stream "
@@ -230,7 +230,7 @@ msgstr ""
 "L'operació donaria com a resultat el canvi del mòdul «%s» flux «%s» al flux "
 "«%s»"
 
-#: libdnf/dnf-context.cpp:3932
+#: libdnf/dnf-context.cpp:3946
 msgid ""
 "It is not possible to switch enabled streams of a module.\n"
 "It is recommended to remove all installed content from the module, and reset "
@@ -263,7 +263,7 @@ msgstr " Problema %1$i: %2$s\n"
 msgid " Problem: %s\n"
 msgstr " Problema: %s\n"
 
-#: libdnf/dnf-rpmts.cpp:79
+#: libdnf/dnf-rpmts.cpp:80
 #, c-format
 msgid ""
 "No available modular metadata for modular package '%s'; cannot be installed "
@@ -272,125 +272,125 @@ msgstr ""
 "No hi ha metadades modulars disponibles per al paquet modular «%s»; no es "
 "pot instal·lar al sistema"
 
-#: libdnf/dnf-rpmts.cpp:105 libdnf/dnf-rpmts.cpp:145
+#: libdnf/dnf-rpmts.cpp:107 libdnf/dnf-rpmts.cpp:147
 #, c-format
 msgid "signature does not verify for %s"
 msgstr "la signatura no es verifica per a %s"
 
-#: libdnf/dnf-rpmts.cpp:112 libdnf/dnf-rpmts.cpp:152
+#: libdnf/dnf-rpmts.cpp:114 libdnf/dnf-rpmts.cpp:154
 #, c-format
 msgid "failed to open(generic error): %s"
 msgstr "s'ha produït un error en obrir (error genèric): %s"
 
-#: libdnf/dnf-rpmts.cpp:124
+#: libdnf/dnf-rpmts.cpp:126
 #, c-format
 msgid "failed to verify key for %s"
 msgstr "s'ha produït un error en verificar la clau per a %s"
 
-#: libdnf/dnf-rpmts.cpp:131
+#: libdnf/dnf-rpmts.cpp:133
 #, c-format
 msgid "public key unavailable for %s"
 msgstr "clau pública no disponible per a %s"
 
-#: libdnf/dnf-rpmts.cpp:138
+#: libdnf/dnf-rpmts.cpp:140
 #, c-format
 msgid "signature not found for %s"
 msgstr "no s'ha trobat la signatura per a %s"
 
-#: libdnf/dnf-rpmts.cpp:186
+#: libdnf/dnf-rpmts.cpp:188
 #, c-format
 msgid "failed to add reinstall element: %1$s [%2$i]"
 msgstr ""
 "s'ha produït un error en afegir l'element de reinstal·lació: %1$s [%2$i]"
 
-#: libdnf/dnf-rpmts.cpp:231
+#: libdnf/dnf-rpmts.cpp:235
 #, c-format
 msgid "failed to add install element: %1$s [%2$i]"
 msgstr "s'ha produït un error en afegir l'element d'instal·lació: %1$s [%2$i]"
 
-#: libdnf/dnf-rpmts.cpp:312
+#: libdnf/dnf-rpmts.cpp:316
 #, c-format
 msgid "Error running transaction: %s"
 msgstr "Error en executar la transacció: %s"
 
-#: libdnf/dnf-rpmts.cpp:321
+#: libdnf/dnf-rpmts.cpp:325
 msgid "Error running transaction and no problems were reported!"
 msgstr "Error en executar la transacció i no s'han notificat problemes!"
 
-#: libdnf/dnf-rpmts.cpp:384
+#: libdnf/dnf-rpmts.cpp:388
 msgid "Fatal error, run database recovery"
 msgstr "Error fatal, executeu la recuperació de la base de dades"
 
-#: libdnf/dnf-rpmts.cpp:393
+#: libdnf/dnf-rpmts.cpp:397
 #, c-format
 msgid "failed to find package %s"
 msgstr "no s'ha pogut trobar el paquet %s"
 
-#: libdnf/dnf-rpmts.cpp:439
+#: libdnf/dnf-rpmts.cpp:443
 #, c-format
 msgid "could not add erase element %1$s(%2$i)"
 msgstr "no s'ha pogut afegir l'element d'esborrament %1$s(%2$i)"
 
-#: libdnf/dnf-sack.cpp:261
+#: libdnf/dnf-sack.cpp:267
 msgid "repo_add_solv() has failed."
 msgstr "repo_add_solv() ha fallat."
 
-#: libdnf/dnf-sack.cpp:425
+#: libdnf/dnf-sack.cpp:431
 #, c-format
 msgid "Loading extension cache %s (%d) failed: "
 msgstr "S'ha produït un error en carregar la memòria cau d'extensió %s (%d): "
 
-#: libdnf/dnf-sack.cpp:439
+#: libdnf/dnf-sack.cpp:445
 #, c-format
 msgid "no %1$s string for %2$s"
 msgstr "no hi ha cap cadena %1$s per a %2$s"
 
-#: libdnf/dnf-sack.cpp:449
+#: libdnf/dnf-sack.cpp:455
 #, c-format
 msgid "failed to open: %s"
 msgstr "s'ha produït un error en obrir: %s"
 
-#: libdnf/dnf-sack.cpp:528
+#: libdnf/dnf-sack.cpp:534
 #, c-format
 msgid "cannot create temporary file: %s"
 msgstr "no es pot crear el fitxer temporal: %s"
 
-#: libdnf/dnf-sack.cpp:538
+#: libdnf/dnf-sack.cpp:544
 #, c-format
 msgid "failed opening tmp file: %s"
 msgstr "s'ha produït un error en obrir el fitxer tmp: %s"
 
-#: libdnf/dnf-sack.cpp:560
+#: libdnf/dnf-sack.cpp:566
 #, c-format
 msgid "While writing primary cache %s repowriter write failed: %i, error: %s"
 msgstr ""
 "Mentre s'escrivia la memòria cau primària %s, l'escriptura del repowriter ha "
 "fallat: %i, error: %s"
 
-#: libdnf/dnf-sack.cpp:570
+#: libdnf/dnf-sack.cpp:576
 #, c-format
 msgid "Failed closing tmp file %s: %s"
 msgstr "S'ha produït un error en tancar el fitxer temporal %s: %s"
 
-#: libdnf/dnf-sack.cpp:580
+#: libdnf/dnf-sack.cpp:586
 #, c-format
 msgid "Failed to use newly written primary cache: %s: "
 msgstr ""
 "S'ha produït un error en utilitzar la memòria cau primària recent escrita: "
 "%s: "
 
-#: libdnf/dnf-sack.cpp:586
+#: libdnf/dnf-sack.cpp:592
 #, c-format
 msgid "Failed to use newly written primary cache: %s"
 msgstr ""
 "S'ha produït un error en utilitzar la memòria cau primària recent escrita: %s"
 
-#: libdnf/dnf-sack.cpp:636
+#: libdnf/dnf-sack.cpp:642
 #, c-format
 msgid "can not create temporary file %s"
 msgstr "no es pot crear el fitxer temporal %s"
 
-#: libdnf/dnf-sack.cpp:676
+#: libdnf/dnf-sack.cpp:682
 #, c-format
 msgid ""
 "While writing extension cache %s (%d): repowriter write failed: %i, error: %s"
@@ -398,74 +398,74 @@ msgstr ""
 "Mentre s'escrivia la memòria cau d'extensió %s (%d): l'escriptura del "
 "repowriter ha fallat: %i, error: %s"
 
-#: libdnf/dnf-sack.cpp:686
+#: libdnf/dnf-sack.cpp:692
 #, c-format
 msgid "While writing extension cache (%d): cannot close temporary file: %s"
 msgstr ""
 "Mentre s'escrivia la memòria cau d'extensió (%d): no es pot tancar el fitxer "
 "temporal: %s"
 
-#: libdnf/dnf-sack.cpp:702
+#: libdnf/dnf-sack.cpp:708
 #, c-format
 msgid "Failed to use newly written extension cache: %s (%d): "
 msgstr ""
 "S'ha produït un error en utilitzar la memòria cau d'extensió recent escrita: "
 "%s (%d): "
 
-#: libdnf/dnf-sack.cpp:709
+#: libdnf/dnf-sack.cpp:715
 #, c-format
 msgid "Failed to use newly written extension cache: %s (%d)"
 msgstr ""
 "S'ha produït un error en utilitzar la memòria cau d'extensió recent escrita: "
 "%s (%d)"
 
-#: libdnf/dnf-sack.cpp:750
+#: libdnf/dnf-sack.cpp:756
 msgid "null repo md file"
 msgstr "fitxer md de dipòsit nul"
 
-#: libdnf/dnf-sack.cpp:759
+#: libdnf/dnf-sack.cpp:765
 #, c-format
 msgid "can not read file %1$s: %2$s"
 msgstr "no es pot llegir el fitxer %1$s: %2$s"
 
-#: libdnf/dnf-sack.cpp:774
+#: libdnf/dnf-sack.cpp:780
 #, c-format
 msgid "While loading repository failed to use %s: "
 msgstr "Mentre es carregava el dipòsit, s'ha fallat d'utilitzar %s: "
 
-#: libdnf/dnf-sack.cpp:785
+#: libdnf/dnf-sack.cpp:791
 msgid "loading of MD_TYPE_PRIMARY has failed."
 msgstr "ha fallat la càrrega de MD_TYPE_PRIMARY."
 
-#: libdnf/dnf-sack.cpp:794
+#: libdnf/dnf-sack.cpp:800
 #, c-format
 msgid "Opening repository primary data has failed: %s"
 msgstr "L'obertura de les dades primàries del dipòsit ha fallat: %s"
 
-#: libdnf/dnf-sack.cpp:805
+#: libdnf/dnf-sack.cpp:811
 #, c-format
 msgid "Loading repomd has failed: %s"
 msgstr "La càrrega de repomd ha fallat: %s"
 
-#: libdnf/dnf-sack.cpp:816
+#: libdnf/dnf-sack.cpp:822
 #, c-format
 msgid "Loading primary has failed: %s"
 msgstr "La càrrega del primari ha fallat: %s"
 
-#: libdnf/dnf-sack.cpp:882
+#: libdnf/dnf-sack.cpp:888
 msgid "failed to auto-detect architecture"
 msgstr "s'ha produït un error en detectar automàticament l'arquitectura"
 
-#: libdnf/dnf-sack.cpp:1047
+#: libdnf/dnf-sack.cpp:1053
 #, c-format
 msgid "failed creating cachedir %s"
 msgstr "s'ha produït un error en crear el directori de memòria cau %s"
 
-#: libdnf/dnf-sack.cpp:1824
+#: libdnf/dnf-sack.cpp:1830
 msgid "failed loading RPMDB"
 msgstr "s'ha produït un error en carregar RPMDB"
 
-#: libdnf/dnf-sack.cpp:2615
+#: libdnf/dnf-sack.cpp:2624
 #, c-format
 msgid "No module defaults found: %s"
 msgstr "No s'han trobat valors predeterminats del mòdul: %s"
@@ -494,77 +494,77 @@ msgstr "fet en un estat %1$p que no tenia una mida establerta! [%2$s]"
 msgid "already at 100%% state [%s]"
 msgstr "ja a l'estat 100%% [%s]"
 
-#: libdnf/dnf-transaction.cpp:302
+#: libdnf/dnf-transaction.cpp:304
 #, c-format
 msgid "Sources not set when trying to ensure package %s"
 msgstr "Les fonts no estan establertes quan s'intenta assegurar el paquet %s"
 
-#: libdnf/dnf-transaction.cpp:328
+#: libdnf/dnf-transaction.cpp:330
 #, c-format
 msgid "Failed to ensure %1$s as repo %2$s not found(%3$i repos loaded)"
 msgstr ""
 "S'ha fallat d'assegurar %1$s ja que no s'ha trobat el dipòsit %2$s (%3$i "
 "dipòsits carregats)"
 
-#: libdnf/dnf-transaction.cpp:369
+#: libdnf/dnf-transaction.cpp:371
 msgid "Failed to check untrusted: "
 msgstr "S'ha fallat de comprovar no fiable: "
 
-#: libdnf/dnf-transaction.cpp:379
+#: libdnf/dnf-transaction.cpp:381
 #, c-format
 msgid "Downloaded file for %s not found"
 msgstr "No s'ha trobat el fitxer descarregat per a %s"
 
-#: libdnf/dnf-transaction.cpp:399
+#: libdnf/dnf-transaction.cpp:401
 #, c-format
 msgid "package %1$s cannot be verified and repo %2$s is GPG enabled: %3$s"
 msgstr ""
 "el paquet %1$s no es pot verificar i el dipòsit %2$s té GPG habilitat: %3$s"
 
-#: libdnf/dnf-transaction.cpp:833 libdnf/dnf-transaction.cpp:906
+#: libdnf/dnf-transaction.cpp:835 libdnf/dnf-transaction.cpp:908
 msgid "Failed to get value for CacheDir"
 msgstr "S'ha fallat d'obtenir el valor per a CacheDir"
 
-#: libdnf/dnf-transaction.cpp:914
+#: libdnf/dnf-transaction.cpp:916
 #, c-format
 msgid "Failed to get filesystem free size for %s: "
 msgstr "S'ha fallat d'obtenir la mida lliure del sistema de fitxers per a %s: "
 
-#: libdnf/dnf-transaction.cpp:922
+#: libdnf/dnf-transaction.cpp:924
 #, c-format
 msgid "Failed to get filesystem free size for %s"
 msgstr "S'ha fallat d'obtenir la mida lliure del sistema de fitxers per a %s"
 
-#: libdnf/dnf-transaction.cpp:938
+#: libdnf/dnf-transaction.cpp:940
 #, c-format
 msgid "Not enough free space in %1$s: needed %2$s, available %3$s"
 msgstr "No hi ha prou espai lliure a %1$s: calen %2$s, disponibles %3$s"
 
-#: libdnf/dnf-transaction.cpp:1197
+#: libdnf/dnf-transaction.cpp:1201
 msgid "failed to set root"
 msgstr "no s'ha pogut establir l'arrel"
 
-#: libdnf/dnf-transaction.cpp:1446
+#: libdnf/dnf-transaction.cpp:1450
 #, c-format
 msgid "Error %i running transaction test"
 msgstr "Error %i en executar la prova de transacció"
 
-#: libdnf/dnf-transaction.cpp:1470
+#: libdnf/dnf-transaction.cpp:1474
 #, c-format
 msgid "Error %i opening rpm database"
 msgstr "Error %i en obrir la base de dades rpm"
 
-#: libdnf/dnf-transaction.cpp:1478 libdnf/dnf-transaction.cpp:1524
+#: libdnf/dnf-transaction.cpp:1482 libdnf/dnf-transaction.cpp:1528
 msgid "The rpmdbCookie() function did not return cookie of rpm database."
 msgstr ""
 "La funció rpmdbCookie() no ha retornat la galeta de la base de dades rpm."
 
-#: libdnf/dnf-transaction.cpp:1493
+#: libdnf/dnf-transaction.cpp:1497
 #, c-format
 msgid "Error %i running transaction"
 msgstr "Error %i en executar la transacció"
 
-#: libdnf/dnf-transaction.cpp:1509
+#: libdnf/dnf-transaction.cpp:1513
 #, c-format
 msgid "Transaction did not go to writing phase, but returned no error(%i)"
 msgstr ""
@@ -581,254 +581,254 @@ msgstr "no es pot obrir el directori %1$s: %2$s"
 msgid "failed to remove %s"
 msgstr "s'ha produït un error en eliminar %s"
 
-#: libdnf/goal/Goal.cpp:78
+#: libdnf/goal/Goal.cpp:79
 msgid "Ill-formed Selector, presence of multiple match objects in the filter"
 msgstr ""
 "Selector mal format, presència de múltiples objectes de coincidència al "
 "filtre"
 
-#: libdnf/goal/Goal.cpp:79
+#: libdnf/goal/Goal.cpp:80
 msgid "Ill-formed Selector used for the operation, incorrect comparison type"
 msgstr ""
 "Selector mal format utilitzat per a l'operació, tipus de comparació "
 "incorrecte"
 
-#: libdnf/goal/Goal.cpp:90 libdnf/goal/Goal.cpp:117
+#: libdnf/goal/Goal.cpp:91 libdnf/goal/Goal.cpp:118
 #, c-format
 msgid "%s from %s does not belong to a distupgrade repository"
 msgstr "%s de %s no pertany a un dipòsit distupgrade"
 
-#: libdnf/goal/Goal.cpp:91 libdnf/goal/Goal.cpp:118
+#: libdnf/goal/Goal.cpp:92 libdnf/goal/Goal.cpp:119
 #, c-format
 msgid "%s from %s has inferior architecture"
 msgstr "%s de %s té una arquitectura inferior"
 
-#: libdnf/goal/Goal.cpp:92
+#: libdnf/goal/Goal.cpp:93
 msgid "problem with installed package "
 msgstr "problema amb el paquet instal·lat "
 
-#: libdnf/goal/Goal.cpp:93 libdnf/goal/Goal.cpp:120
+#: libdnf/goal/Goal.cpp:94 libdnf/goal/Goal.cpp:121
 msgid "conflicting requests"
 msgstr "sol·licituds conflictives"
 
-#: libdnf/goal/Goal.cpp:94 libdnf/goal/Goal.cpp:121
+#: libdnf/goal/Goal.cpp:95 libdnf/goal/Goal.cpp:122
 msgid "unsupported request"
 msgstr "sol·licitud no compatible"
 
-#: libdnf/goal/Goal.cpp:95 libdnf/goal/Goal.cpp:122
+#: libdnf/goal/Goal.cpp:96 libdnf/goal/Goal.cpp:123
 msgid "nothing provides requested "
 msgstr "res no proporciona el sol·licitat "
 
-#: libdnf/goal/Goal.cpp:96
+#: libdnf/goal/Goal.cpp:97
 #, c-format
 msgid "package %s does not exist"
 msgstr "el paquet %s no existeix"
 
-#: libdnf/goal/Goal.cpp:97 libdnf/goal/Goal.cpp:124
+#: libdnf/goal/Goal.cpp:98 libdnf/goal/Goal.cpp:125
 msgid " is provided by the system"
 msgstr " és proporcionat pel sistema"
 
-#: libdnf/goal/Goal.cpp:98 libdnf/goal/Goal.cpp:125
+#: libdnf/goal/Goal.cpp:99 libdnf/goal/Goal.cpp:126
 msgid "some dependency problem"
 msgstr "algun problema de dependència"
 
-#: libdnf/goal/Goal.cpp:99
+#: libdnf/goal/Goal.cpp:100
 msgid "cannot install the best update candidate for package "
 msgstr "no es pot instal·lar el millor candidat d'actualització per al paquet "
 
-#: libdnf/goal/Goal.cpp:100 libdnf/goal/Goal.cpp:127
+#: libdnf/goal/Goal.cpp:101 libdnf/goal/Goal.cpp:128
 msgid "cannot install the best candidate for the job"
 msgstr "no es pot instal·lar el millor candidat per a la feina"
 
-#: libdnf/goal/Goal.cpp:101
+#: libdnf/goal/Goal.cpp:102
 #, c-format
 msgid "package %s from %s is filtered out by modular filtering"
 msgstr "el paquet %s de %s està filtrat pel filtratge modular"
 
-#: libdnf/goal/Goal.cpp:102
+#: libdnf/goal/Goal.cpp:103
 #, c-format
 msgid "package %s from %s does not have a compatible architecture"
 msgstr "el paquet %s de %s no té una arquitectura compatible"
 
-#: libdnf/goal/Goal.cpp:103
+#: libdnf/goal/Goal.cpp:104
 #, c-format
 msgid "package %s from %s is not installable"
 msgstr "el paquet %s de %s no és instal·lable"
 
-#: libdnf/goal/Goal.cpp:104
+#: libdnf/goal/Goal.cpp:105
 #, c-format
 msgid "package %s from %s is filtered out by exclude filtering"
 msgstr "el paquet %s de %s està filtrat pel filtratge d'exclusió"
 
-#: libdnf/goal/Goal.cpp:105
+#: libdnf/goal/Goal.cpp:106
 #, c-format
 msgid "nothing provides %s needed by %s from %s"
 msgstr "res no proporciona %s necessari per %s de %s"
 
-#: libdnf/goal/Goal.cpp:106
+#: libdnf/goal/Goal.cpp:107
 #, c-format
 msgid "cannot install both %s from %s and %s from %s"
 msgstr "no es poden instal·lar alhora %s de %s i %s de %s"
 
-#: libdnf/goal/Goal.cpp:107
+#: libdnf/goal/Goal.cpp:108
 #, c-format
 msgid "package %s from %s conflicts with %s provided by %s from %s"
 msgstr "el paquet %s de %s entra en conflicte amb %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:108
+#: libdnf/goal/Goal.cpp:109
 #, c-format
 msgid "package %s from %s obsoletes %s provided by %s from %s"
 msgstr "el paquet %s de %s fa obsolet %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:109
+#: libdnf/goal/Goal.cpp:110
 #, c-format
 msgid "installed package %s obsoletes %s provided by %s from %s"
 msgstr "el paquet instal·lat %s fa obsolet %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:110
+#: libdnf/goal/Goal.cpp:111
 #, c-format
 msgid "package %s from %s implicitly obsoletes %s provided by %s from %s"
 msgstr ""
 "el paquet %s de %s fa obsolet implícitament %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:111
+#: libdnf/goal/Goal.cpp:112
 #, c-format
 msgid ""
 "package %s from %s requires %s, but none of the providers can be installed"
 msgstr ""
 "el paquet %s de %s requereix %s, però cap dels proveïdors es pot instal·lar"
 
-#: libdnf/goal/Goal.cpp:112
+#: libdnf/goal/Goal.cpp:113
 #, c-format
 msgid "package %s from %s conflicts with %s provided by itself"
 msgstr ""
 "el paquet %s de %s entra en conflicte amb %s proporcionat per ell mateix"
 
-#: libdnf/goal/Goal.cpp:113
+#: libdnf/goal/Goal.cpp:114
 #, c-format
 msgid "both package %s from %s and %s from %s obsolete %s"
 msgstr "tant el paquet %s de %s com %s de %s fan obsolet %s"
 
-#: libdnf/goal/Goal.cpp:119
+#: libdnf/goal/Goal.cpp:120
 msgid "problem with installed module "
 msgstr "problema amb el mòdul instal·lat "
 
-#: libdnf/goal/Goal.cpp:123
+#: libdnf/goal/Goal.cpp:124
 #, c-format
 msgid "module %s does not exist"
 msgstr "el mòdul %s no existeix"
 
-#: libdnf/goal/Goal.cpp:126
+#: libdnf/goal/Goal.cpp:127
 msgid "cannot install the best update candidate for module "
 msgstr "no es pot instal·lar el millor candidat d'actualització per al mòdul "
 
-#: libdnf/goal/Goal.cpp:128 libdnf/goal/Goal.cpp:131
+#: libdnf/goal/Goal.cpp:129 libdnf/goal/Goal.cpp:132
 #, c-format
 msgid "module %s from %s is disabled"
 msgstr "el mòdul %s de %s està desactivat"
 
-#: libdnf/goal/Goal.cpp:129
+#: libdnf/goal/Goal.cpp:130
 #, c-format
 msgid "module %s from %s does not have a compatible architecture"
 msgstr "el mòdul %s de %s no té una arquitectura compatible"
 
-#: libdnf/goal/Goal.cpp:130
+#: libdnf/goal/Goal.cpp:131
 #, c-format
 msgid "module %s from %s is not installable"
 msgstr "el mòdul %s de %s no és instal·lable"
 
-#: libdnf/goal/Goal.cpp:132
+#: libdnf/goal/Goal.cpp:133
 #, c-format
 msgid "nothing provides %s needed by module %s from %s"
 msgstr "res no proporciona %s necessari pel mòdul %s de %s"
 
-#: libdnf/goal/Goal.cpp:133
+#: libdnf/goal/Goal.cpp:134
 #, c-format
 msgid "cannot install both modules %s from %s and %s from %s"
 msgstr "no es poden instal·lar alhora els mòduls %s de %s i %s de %s"
 
-#: libdnf/goal/Goal.cpp:134
+#: libdnf/goal/Goal.cpp:135
 #, c-format
 msgid "module %s from %s conflicts with %s provided by %s from %s"
 msgstr "el mòdul %s de %s entra en conflicte amb %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:135
+#: libdnf/goal/Goal.cpp:136
 #, c-format
 msgid "module %s from %s obsoletes %s provided by %s from %s"
 msgstr "el mòdul %s de %s fa obsolet %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:136
+#: libdnf/goal/Goal.cpp:137
 #, c-format
 msgid "installed module %s obsoletes %s provided by %s from %s"
 msgstr "el mòdul instal·lat %s fa obsolet %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:137
+#: libdnf/goal/Goal.cpp:138
 #, c-format
 msgid "module %s from %s implicitly obsoletes %s provided by %s from %s"
 msgstr ""
 "el mòdul %s de %s fa obsolet implícitament %s proporcionat per %s de %s"
 
-#: libdnf/goal/Goal.cpp:138
+#: libdnf/goal/Goal.cpp:139
 #, c-format
 msgid ""
 "module %s from %s requires %s, but none of the providers can be installed"
 msgstr ""
 "el mòdul %s de %s requereix %s, però cap dels proveïdors es pot instal·lar"
 
-#: libdnf/goal/Goal.cpp:139
+#: libdnf/goal/Goal.cpp:140
 #, c-format
 msgid "module %s from %s conflicts with %s provided by itself"
 msgstr ""
 "el mòdul %s de %s entra en conflicte amb %s proporcionat per ell mateix"
 
-#: libdnf/goal/Goal.cpp:140
+#: libdnf/goal/Goal.cpp:141
 #, c-format
 msgid "both module %s from %s and %s from %s obsolete %s"
 msgstr "tant el mòdul %s de %s com %s de %s fan obsolet %s"
 
-#: libdnf/goal/Goal.cpp:1216
+#: libdnf/goal/Goal.cpp:1217
 msgid "no solver set"
 msgstr "cap solucionador establert"
 
-#: libdnf/goal/Goal.cpp:1221
+#: libdnf/goal/Goal.cpp:1222
 #, c-format
 msgid "failed to make %s absolute"
 msgstr "s'ha fallat de fer %s absolut"
 
-#: libdnf/goal/Goal.cpp:1228
+#: libdnf/goal/Goal.cpp:1229
 #, c-format
 msgid "failed writing debugdata to %1$s: %2$s"
 msgstr "s'ha fallat d'escriure dades de depuració a %1$s: %2$s"
 
-#: libdnf/goal/Goal.cpp:1240
+#: libdnf/goal/Goal.cpp:1241
 msgid "no solv in the goal"
 msgstr "no hi ha solv a l'objectiu"
 
-#: libdnf/goal/Goal.cpp:1242
+#: libdnf/goal/Goal.cpp:1243
 msgid "no solution, cannot remove protected package"
 msgstr "no hi ha cap solució, no es pot eliminar el paquet protegit"
 
-#: libdnf/goal/Goal.cpp:1245
+#: libdnf/goal/Goal.cpp:1246
 msgid "no solution possible"
 msgstr "no hi ha cap solució possible"
 
-#: libdnf/goal/Goal.cpp:1371
+#: libdnf/goal/Goal.cpp:1372
 msgid "Problem: "
 msgstr "Problema: "
 
-#: libdnf/goal/Goal.cpp:1376
+#: libdnf/goal/Goal.cpp:1377
 #, c-format
 msgid "Problem %d: "
 msgstr "Problema %d: "
 
-#: libdnf/goal/Goal.cpp:1763
+#: libdnf/goal/Goal.cpp:1764
 msgid ""
 "The operation would result in removing the following protected packages: "
 msgstr ""
 "L'operació donaria com a resultat l'eliminació dels següents paquets "
 "protegits: "
 
-#: libdnf/goal/Goal.cpp:1779
+#: libdnf/goal/Goal.cpp:1780
 msgid ""
 "The operation would result in broken dependencies for the following "
 "protected packages: "
@@ -1030,8 +1030,8 @@ msgstr "No es pot llegir el directori de connectors \"%s\": %s"
 msgid "Can't load plugin \"%s\": %s"
 msgstr "No es pot carregar el connector \"%s\": %s"
 
-#: libdnf/repo/Crypto.cpp:99 libdnf/repo/Repo.cpp:1030
-#: libdnf/repo/Repo.cpp:1104 libdnf/repo/Repo.cpp:1147
+#: libdnf/repo/Crypto.cpp:99 libdnf/repo/Repo.cpp:1029
+#: libdnf/repo/Repo.cpp:1103 libdnf/repo/Repo.cpp:1146
 #, c-format
 msgid "Cannot create repo temporary directory \"%s\": %s"
 msgstr "No es pot crear el directori temporal del dipòsit «%s»: %s"
@@ -1046,23 +1046,23 @@ msgstr ""
 "indefinit. Està depreciat i el suport s'eliminarà en futures versions. "
 "Utilitzeu l'operador '=' en el seu lloc."
 
-#: libdnf/repo/Repo.cpp:310
+#: libdnf/repo/Repo.cpp:311
 #, c-format
 msgid "Repository %s has no mirror or baseurl set."
 msgstr "El dipòsit %s no té establerta cap rèplica o url base."
 
-#: libdnf/repo/Repo.cpp:319
+#: libdnf/repo/Repo.cpp:320
 #, c-format
 msgid "Repository '%s' has unsupported type: 'type=%s', skipping."
 msgstr "El dipòsit «%s» té un tipus no compatible: «type=%s», s'omet."
 
-#: libdnf/repo/Repo.cpp:508 libdnf/repo/Repo.cpp:625 libdnf/repo/Repo.cpp:656
-#: libdnf/repo/Repo.cpp:1268
+#: libdnf/repo/Repo.cpp:507 libdnf/repo/Repo.cpp:624 libdnf/repo/Repo.cpp:655
+#: libdnf/repo/Repo.cpp:1267
 #, c-format
 msgid "repo '%s': 'basecachedir' is not set"
 msgstr "dipòsit «%s»: 'basecachedir' no està establert"
 
-#: libdnf/repo/Repo.cpp:531
+#: libdnf/repo/Repo.cpp:530
 msgid ""
 "Maximum download speed is lower than minimum. Please change configuration of "
 "minrate or throttle"
@@ -1070,139 +1070,139 @@ msgstr ""
 "La velocitat màxima de baixada és inferior que la mínima. Canvieu la "
 "configuració de minrate o throttle"
 
-#: libdnf/repo/Repo.cpp:561
+#: libdnf/repo/Repo.cpp:560
 #, c-format
 msgid "repo '%s': 'proxy_username' is set but not 'proxy_password'"
 msgstr "dipòsit «%s»: 'proxy_username' està establert però no 'proxy_password'"
 
-#: libdnf/repo/Repo.cpp:563
+#: libdnf/repo/Repo.cpp:562
 msgid "'proxy_username' is set but not 'proxy_password'"
 msgstr "'proxy_username' està establert però no 'proxy_password'"
 
-#: libdnf/repo/Repo.cpp:644
+#: libdnf/repo/Repo.cpp:643
 #, c-format
 msgid "Cannot find a valid baseurl for repo: %s"
 msgstr "No es pot trobar un url base vàlid per al dipòsit: %s"
 
-#: libdnf/repo/Repo.cpp:689
+#: libdnf/repo/Repo.cpp:688
 #, c-format
 msgid "Failed to retrieve GPG key for repo '%s': %s"
 msgstr "S'ha fallat d'obtenir la clau GPG per al dipòsit «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:750
+#: libdnf/repo/Repo.cpp:749
 #, c-format
 msgid "repo %s: 0x%s already imported"
 msgstr "dipòsit %s: 0x%s ja importat"
 
-#: libdnf/repo/Repo.cpp:756
+#: libdnf/repo/Repo.cpp:755
 #, c-format
 msgid "repo %s: automatically importing key 0x%s (%s, fingerprint %s) from %s"
 msgstr ""
 "dipòsit %s: s'està important automàticament la clau 0x%s (%s, empremta %s) "
 "des de %s"
 
-#: libdnf/repo/Repo.cpp:769 libdnf/utils/filesystem.cpp:79
+#: libdnf/repo/Repo.cpp:768 libdnf/utils/filesystem.cpp:79
 #, c-format
 msgid "Failed to create directory \"%s\": %d - %s"
 msgstr "S'ha produït un error en crear el directori \"%s\": %d - %s"
 
-#: libdnf/repo/Repo.cpp:777
+#: libdnf/repo/Repo.cpp:776
 #, c-format
 msgid "repo %s: imported key 0x%s."
 msgstr "dipòsit %s: clau importada 0x%s."
 
-#: libdnf/repo/Repo.cpp:1044
+#: libdnf/repo/Repo.cpp:1043
 #, c-format
 msgid "reviving: repo '%s' skipped, no metalink."
 msgstr "reactivant: dipòsit «%s» omès, sense metalink."
 
-#: libdnf/repo/Repo.cpp:1063
+#: libdnf/repo/Repo.cpp:1062
 #, c-format
 msgid "reviving: repo '%s' skipped, no usable hash."
 msgstr "reactivant: dipòsit «%s» omès, sense hash utilitzable."
 
-#: libdnf/repo/Repo.cpp:1086
+#: libdnf/repo/Repo.cpp:1085
 #, c-format
 msgid "reviving: failed for '%s', mismatched %s sum."
 msgstr "reactivant: ha fallat per a «%s», suma %s no coincident."
 
-#: libdnf/repo/Repo.cpp:1092
+#: libdnf/repo/Repo.cpp:1091
 #, c-format
 msgid "reviving: '%s' can be revived - metalink checksums match."
 msgstr ""
 "reactivant: «%s» es pot reactivar - les sumes de comprovació metalink "
 "coincideixen."
 
-#: libdnf/repo/Repo.cpp:1121
+#: libdnf/repo/Repo.cpp:1120
 #, c-format
 msgid "reviving: '%s' can be revived - repomd matches."
 msgstr "reactivant: «%s» es pot reactivar - repomd coincideix."
 
-#: libdnf/repo/Repo.cpp:1123
+#: libdnf/repo/Repo.cpp:1122
 #, c-format
 msgid "reviving: failed for '%s', mismatched repomd."
 msgstr "reactivant: ha fallat per a «%s», repomd no coincident."
 
-#: libdnf/repo/Repo.cpp:1141
+#: libdnf/repo/Repo.cpp:1140
 #, c-format
 msgid "Cannot create repo destination directory \"%s\": %s"
 msgstr "No es pot crear el directori de destinació del dipòsit «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:1161
+#: libdnf/repo/Repo.cpp:1160
 #, c-format
 msgid "Cannot create directory \"%s\": %s"
 msgstr "No es pot crear el directori «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:1184
+#: libdnf/repo/Repo.cpp:1183
 #, c-format
 msgid "Cannot rename directory \"%s\" to \"%s\": %s"
 msgstr "No es pot canviar el nom del directori «%s» a «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:1207
+#: libdnf/repo/Repo.cpp:1206
 #, c-format
 msgid "repo: using cache for: %s"
 msgstr "dipòsit: s'utilitza la memòria cau per: %s"
 
-#: libdnf/repo/Repo.cpp:1219
+#: libdnf/repo/Repo.cpp:1218
 #, c-format
 msgid "Cache-only enabled but no cache for '%s'"
 msgstr "Només memòria cau habilitada però sense memòria cau per a «%s»"
 
-#: libdnf/repo/Repo.cpp:1223
+#: libdnf/repo/Repo.cpp:1222
 #, c-format
 msgid "repo: downloading from remote: %s"
 msgstr "dipòsit: es baixa del remot: %s"
 
-#: libdnf/repo/Repo.cpp:1230
+#: libdnf/repo/Repo.cpp:1229
 #, c-format
 msgid "Failed to download metadata for repo '%s': %s"
 msgstr "S'ha fallat de baixar les metadades per al dipòsit «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:1256
+#: libdnf/repo/Repo.cpp:1255
 msgid "getCachedir(): Computation of SHA256 failed"
 msgstr "getCachedir(): Ha fallat el càlcul de SHA256"
 
-#: libdnf/repo/Repo.cpp:1284
+#: libdnf/repo/Repo.cpp:1283
 #, c-format
 msgid "Cannot create persistdir \"%s\": %s"
 msgstr "No es pot crear persistdir «%s»: %s"
 
-#: libdnf/repo/Repo.cpp:1686
+#: libdnf/repo/Repo.cpp:1685
 msgid "resume cannot be used simultaneously with the byterangestart param"
 msgstr ""
 "resume no es pot utilitzar simultàniament amb el paràmetre byterangestart"
 
-#: libdnf/repo/Repo.cpp:1703
+#: libdnf/repo/Repo.cpp:1702
 #, c-format
 msgid "PackageTarget initialization failed: %s"
 msgstr "La inicialització de PackageTarget ha fallat: %s"
 
-#: libdnf/repo/Repo.cpp:1809
+#: libdnf/repo/Repo.cpp:1808
 #, c-format
 msgid "Cannot open %s: %s"
 msgstr "No es pot obrir %s: %s"
 
-#: libdnf/repo/Repo.cpp:1853
+#: libdnf/repo/Repo.cpp:1852
 #, c-format
 msgid "Log handler with id %ld doesn't exist"
 msgstr "El gestor de registre amb id %ld no existeix"
