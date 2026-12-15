@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-06-20 09:18-0400\n"
-"PO-Revision-Date: 2026-12-11 17:00+0000\n"
+"PO-Revision-Date: 2026-12-15 09:02+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/"
 "libdnf-master/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: libdnf/conf/ConfigMain.cpp:62 libdnf/conf/OptionSeconds.cpp:40
 msgid "no value specified"
@@ -357,7 +357,7 @@ msgstr "Transakcija nenonāca līdz rakstīšanas fāzei, bet neatgrieza kļūdu
 #: libdnf/dnf-utils.cpp:111 libdnf/hy-iutil.cpp:399
 #, c-format
 msgid "cannot open directory %1$s: %2$s"
-msgstr "nevar atvērt mapi %1$s: %2$s"
+msgstr "nevar atvērt direktoriju %1$s: %2$s"
 
 #: libdnf/dnf-utils.cpp:136
 #, c-format
@@ -600,7 +600,7 @@ msgstr "Neizdevās iestatīt %1$s atļaujas: %2$s"
 #: libdnf/hy-iutil.cpp:376
 #, c-format
 msgid "cannot create directory %1$s: %2$s"
-msgstr "nevar izveidot mapi %1$s: %2$s"
+msgstr "nevar izveidot direktoriju %1$s: %2$s"
 
 #: libdnf/hy-iutil.cpp:411
 #, c-format
@@ -657,7 +657,7 @@ msgstr "Nevar ielādēt moduļa „%s:%s” drošā režīma (Fail-Safe) datus"
 #: libdnf/module/ModulePackageContainer.cpp:1638
 #, c-format
 msgid "Unable to create directory \"%s\" for modular Fail Safe data: %s"
-msgstr "Nevar izveidot mapi „%s” moduļu drošā režīma datiem: %s"
+msgstr "Nevar izveidot direktoriju „%s” moduļu drošā režīma datiem: %s"
 
 #: libdnf/module/ModulePackageContainer.cpp:1660
 #, c-format
@@ -718,7 +718,7 @@ msgstr "Plugins::loadPlugins() dirPath nevar būt tukšs"
 #: libdnf/plugin/plugin.cpp:105
 #, c-format
 msgid "Can't read plugin directory \"%s\": %s"
-msgstr "Nevar nolasīt spraudņu mapi „%s”: %s"
+msgstr "Nevar nolasīt spraudņu direktoriju „%s”: %s"
 
 #: libdnf/plugin/plugin.cpp:114
 #, c-format
@@ -822,22 +822,22 @@ msgstr "atdzīvināšana: „%s” neizdevās, neatbilst repomd."
 #: libdnf/repo/Repo.cpp:1257
 #, c-format
 msgid "Cannot create repo destination directory \"%s\": %s"
-msgstr "Nevar izveidot repozitorija galamērķa mapi „%s”: %s"
+msgstr "Nevar izveidot repozitorija galamērķa direktoriju „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1263
 #, c-format
 msgid "Cannot create repo temporary directory \"%s\": %s"
-msgstr "Nevar izveidot repozitorija pagaidu mapi „%s”: %s"
+msgstr "Nevar izveidot repozitorija pagaidu direktoriju „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1277
 #, c-format
 msgid "Cannot create directory \"%s\": %s"
-msgstr "Nevar izveidot mapi „%s”: %s"
+msgstr "Nevar izveidot direktoriju „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1300
 #, c-format
 msgid "Cannot rename directory \"%s\" to \"%s\": %s"
-msgstr "Nevar pārdēvēt mapi „%s” par „%s”: %s"
+msgstr "Nevar pārdēvēt direktoriju „%s” par „%s”: %s"
 
 #: libdnf/repo/Repo.cpp:1323
 #, c-format
